@@ -1,1 +1,16 @@
-Welcome to the viade_en2b wiki!
+### Welcome to the viade_en2b wiki!
+
+Here we will list and store every meeting done in the weekly laboratory classes.
+
+Here are the minutes of each meeting:
+- [Meeting Laboratory 01](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-01)
+- [Meeting Laboratory 02](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-02)
+
+Group EN2B members:
+- Guillermo Fernández-Campoamor Fernández
+- Andrés García Celis
+- Alejandro Matas Sánchez
+- Clara Miranda García
+- Miguel Rodríguez Huerta
+- Violeta Ruiz Martínez
+- Fernando Sáenz de Santa María Modroño
