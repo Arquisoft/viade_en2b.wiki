@@ -1,7 +1,7 @@
 # Minutes Meeting Laboratory 02
 
 - Date:           10/02/2020 
-- Time:           12:00 
+- Time:           12:20
 - Note taker:     Fernando Sáenz de Santa María Modroño
 
 ## Attendees
@@ -16,17 +16,26 @@
 
 ## Decisions taken by the team
 
-First, we decide the division for investigation work for the following week:
+### Project documentation
+The team has decided to split the development of the documentation of the project, the first task ahead.
 
-### Back-end
-- Clara Miranda García
-- Miguel Rodríguez Huerta
-- Violeta Ruiz Martínez
-- Andrés García Celis
+- Introduction
+  - Guillermo
+  - Miguel
+- Constraints
+  - Andrés
+  - Fernando
+- Context
+  - Clara
+  - Alejandro
+  - Violeta
 
-### Front-end
-- Fernando Sáenz de Santa María Modroño
-- Alejandro Matas Sánchez
-- Guillermo Fernández-Campoamor Fernández
+### React and React Native
 
-Second, we decide to follow an agile methodology of developing.
+The team is set on developing Web-first using React Native.
+
+We did an overview of how a simple React website was made, with the demo that Guillermo prepared.
+
+### Developing process
+
+We'll use github projects to develop using kanban cards, on both documentation and the project itself.
