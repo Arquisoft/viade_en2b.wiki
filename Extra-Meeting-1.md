@@ -1,4 +1,4 @@
-# Minutes Meeting Laboratory 02
+# Minutes Extra meeting 1
 
 - Date:           20/02/2020 
 - Time:           14:20
