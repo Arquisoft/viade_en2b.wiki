@@ -5,6 +5,8 @@ Here we will list and store every meeting done in the weekly laboratory classes.
 Here are the minutes of each meeting:
 - [Meeting Laboratory 01](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-01)
 - [Meeting Laboratory 02](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-02)
+- [Meeting Laboratory 03](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-03)
+- [Extra Meeting 91](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-1)
 
 Group EN2B members:
 - Guillermo Fernández-Campoamor Fernández
