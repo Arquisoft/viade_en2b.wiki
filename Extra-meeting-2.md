@@ -21,7 +21,7 @@ In this meeting the following matters where issued:
 - Tripledoc and rdflex were discussed to be used, but no decision was taken.
 - How to make a SOLID mock in order to test the application.
 - Decisions about caches, how many must be used.
-- Which map APIs are goint to be used.
+- Which map APIs are going to be used.
 - The CRUD routes management.
 - Login part of the application.
 
