@@ -15,8 +15,8 @@
     Guillermo Fernández-Campoamor Fernández
 
 ## Decisions taken by the team
-# Take order of the tasks to decide in meetings beforehand
-We decide to make before the meetings from now on a list of topics to talk in the next meeting.
+### Decide the topics of the meetings beforehand.
+From now on we decide to make a list of topics to talk before the next meeting to have a proper order of topics to discuss.
 
 ### Track of what people do and in what they need help
 It`s been decided that if someone doesn`t finish a task on time someone will take his work and finish it saying the % of the task done by each of them(only when someone doesn`t finish it on time).
