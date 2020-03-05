@@ -9,7 +9,7 @@ Here are the minutes of each meeting:
 - [Meeting Laboratory 04](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-04)
 - [Extra Meeting 01](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-1)
 - [Extra Meeting 02](https://github.com/Arquisoft/viade_en2b/wiki/Extra-meeting-2)
-
+- [Extra Meeting 03]()
 Group EN2B members:
 - Guillermo Fernández-Campoamor Fernández
 - Andrés García Celis
