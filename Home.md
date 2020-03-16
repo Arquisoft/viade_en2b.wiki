@@ -7,6 +7,8 @@ Here are the minutes of each meeting:
 - [Meeting Laboratory 02](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-02)
 - [Meeting Laboratory 03](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-03)
 - [Meeting Laboratory 04](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-04)
+- [Meeting Laboratory 05](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-05)
+- [Meeting Laboratory 06](https://github.com/Arquisoft/viade_en2b/wiki/Meeting-Laboratory-06)
 - [Extra Meeting 01](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-1)
 - [Extra Meeting 02](https://github.com/Arquisoft/viade_en2b/wiki/Extra-meeting-2)
 - [Extra Meeting 03](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-3)
