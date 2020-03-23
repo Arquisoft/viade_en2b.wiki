@@ -22,7 +22,7 @@ We talked about the making of a personalized logo for the application and the co
 We had a reunion with the teacher where we discussed what we plan to do in the following weeks. We basically have the same work plan as before, continue with the tests and documentation while also developing the new functionalities.
 
 ## What we will do this following week:
-- Fernando Sáenz de Santa María Modroño: Implement the about, setting view and make the dark mode work.
+- Fernando Sáenz de Santa María Modroño: Implement the about, setting view and make the dark mode work. Possibly create an SVG for the app's logo.
 - Clara Miranda García: Finish the adding and deleting of friends. And investigate about how to add comments to the routes.
 - Alejandro Matas Sánchez: Try to integrate the back-end and the front-end of the friend list. Also change the look of the routes list adding the cards.
 - Miguel Rodríguez Huerta: Continue investigating about creating routes in real time and storing them in the pod.
