@@ -24,7 +24,7 @@ We also talked about following the standart proposed by the other group in our l
 We talked about doing further research into the commenting part of the application.
 We also discussed about the map api that we would use in the app.
 
-##Documentation division
+## Documentation division
 Runtime View: Clara
 Deployment View: Fernando
 Crosscutting Concepts: Miguel
