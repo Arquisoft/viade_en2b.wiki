@@ -2,6 +2,7 @@
 
 - Date:           03/04/2020 
 - Time:           17:00
+- Duration:       3h 22 m
 - Note taker:     Clara Miranda García
 
 ## Attendees
