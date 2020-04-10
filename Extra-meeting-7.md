@@ -33,12 +33,16 @@ The documentation will have to be polished entirely, mainly the diagrams and som
 
 More time has to be put into the sending and retrieving of notifications in the POD. As of now, results haven't been fruitful.
 
+#### Recording of routes
+
+We tried to add routes by recording them to practice the presentation and were succesfull in it.
+
 ### Tasks assigned
 
 - Miguel: Point 8 of the documentation, pop-up to choose a name for the route when you end the recording, add support for GPX files, alert when you are recording the route, and review tests.
 - Guillermo: Point 9 of the documentation, pop-up to share routes, pop-up to choose a name for the route when you end the recording (with Miguel).
 - Clara: Add comments and sharing functionalities.
 - Violeta: Get the notifications from the POD.
-- Fernando: Branding and improve some of the views.
+- Fernando: Branding and try to make the map to update in real-time when recording a route.
 - Alejandro: Point 10 of the documentation, add the view for the comments.
 - Andrés: Add the last tests for the backend, fill all the points in the documentation (expect points 8, 9, 10), add new end-to-end Cucumber tests.
