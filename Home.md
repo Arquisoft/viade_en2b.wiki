@@ -17,6 +17,7 @@ Here are the minutes of each meeting:
 - [Extra Meeting 04](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-4)
 - [Extra Meeting 05](https://github.com/Arquisoft/viade_en2b/wiki/Extra-Meeting-5)
 - [Extra Meeting 06](https://github.com/Arquisoft/viade_en2b/wiki/Extra-meeting-6)
+- [Extra Meeting 07](https://github.com/Arquisoft/viade_en2b/wiki/Extra-meeting-7)
 
 Group EN2B members:
 - Guillermo Fernández-Campoamor Fernández
