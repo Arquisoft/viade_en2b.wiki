@@ -2,7 +2,7 @@
 
 - Date:           30/04/2020 
 - Time:           15:30
-- Duration:       6 hours
+- Duration:       8 hours
 - Note taker:     Andrés García Celis
 
 ## Attendees
